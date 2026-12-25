@@ -1,0 +1,364 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Noto Sans", sans-serif;
+}
+header{
+    position: sticky;
+    top: 0px;
+    box-shadow: 0px -20px 1px;
+    z-index: 1;
+}
+nav{
+    width: 100%;
+    height: 88px;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    /* box-shadow: 0px 0px 18px rgba(0, 0, 0, 0.15); */
+}
+ /* nav first */
+.logo img{
+    width: 120px;
+    height: 65px;
+    margin-left: 150px;
+    /* margin-top: 7px; */
+    cursor: pointer;
+}
+/* nav second option  */
+.option ul{
+        display: flex;
+    margin-left: 176px;
+    gap: 37px;
+}
+.option ul li{
+    list-style-type: none;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.option ul li:hover{
+    transform: scale(1.1) translateY(-4px);
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+}
+/* third download button */
+.download button{
+    margin-left: 50px;
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 12px 28px;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 5px;
+    font-weight: bolder;
+    font-size: 16px;
+    font-family: monospace;
+    cursor: pointer;
+}
+.download button a{
+    text-decoration: none;
+    color: white;
+}
+
+/* top main part*/
+.topmaincontent{
+    background-color: rgb(247, 250, 255);
+    width: 100%;
+    height: 637px;
+}
+/* india#1 part */
+.india span{
+        font-size: 48px;
+    font-weight: bolder;
+    display: flex;
+    margin-left: 109px;
+    position: relative;
+    top: 78px;
+    line-height: 60px;
+    color: rgb(51, 51, 51);
+}
+.india p{
+    font-weight: 300;
+    font-size: 28px;
+    margin-left: 109px;
+    position: relative;
+    top: 90px;
+    color: rgb(57, 68, 84);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.input{
+    margin-top: 109px;
+}
+.location input{
+         height: 72px;
+    width: 600px;
+    margin-top: 22px;
+    margin-left: 109px;
+    padding-left: 60px;
+    border-radius: 10px;
+    border: 1px solid;
+    color: rgb(51, 51, 51);
+    font-size: 18px;
+}
+.location i{
+        position: relative;
+    right: 40vw;
+    font-size: 25px;
+}
+
+.l2 i{
+        font-size: 23px;
+    position: relative;
+    right: 40vw;
+
+}
+
+.autoimg img{
+    position: relative;
+        bottom: 21vw;
+    left: 52.5vw;
+}
+/* Book ride button */
+
+.bookride button{
+       border: none;
+    background-color: rgb(255, 202, 32);
+    color: black;
+    height: 80px;
+    width: 600px;
+    position: relative;
+    left: 109px;
+    bottom: 24vw;
+    border-radius: 10px;
+    font-size: 29px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.bookride button a{
+    text-decoration: none;
+    color: black;
+}
+/* main second part */
+.secondmainpart h1{
+    font-size: 48px;
+    margin-left: 135px;
+    margin-top: 45px;
+    color: rgb(51, 51, 51);
+}
+main .yellowline{
+    height: 4px;
+    width: 130px;
+    background-color:rgb(255, 202, 32);
+    margin-left: 130px;
+    margin-top: 10px;
+}
+.boxes{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    height: 380px;
+    max-width: 80vw;
+    margin: auto;
+    margin-top: 30px;
+    gap: 40px;
+}
+.box{
+   height: 157px;
+    width: 348px;
+    background-color: rgb(241, 239, 239);
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+}
+.box1{
+    background-image: url("https://content-cus.rapido.bike/image/serviceimage.svg");
+    background-size: contain;
+    background-position: center;
+    
+}
+.box2{
+    background-image: url("https://content-cus.rapido.bike/image/auto_service.png");
+    background-size: contain;
+    background-position: center;
+}
+.box3{
+    background-image: url("https://content-cus.rapido.bike/image/cab_service.png");
+    background-size: contain;
+    background-position: center;
+}
+.box4{
+    background-image: url("https://content-cus.rapido.bike/image/parcel_service.png");
+    background-size: contain;
+    background-position: center;
+}
+.box5{
+       background-image: url(https://content-cus.rapido.bike/image/travel_service.png);
+    background-size: cover;
+    background-position: top left;
+        background-color: rgb(248 248 248);
+}
+
+.box6{
+    background-image: url("https://content-cus.rapido.bike/image/metro_service.png");
+    background-size: contain;
+    background-position: center;
+}
+
+/* main third part */
+
+.parent{
+    height: 686px;
+    width: 100%;
+    background-color: rgb(248, 248, 248);
+    margin-top: 40px;
+}
+.parent .yellowline{
+    height: 4px;
+    width: 130px;
+    background-color:rgb(255, 202, 32);
+    margin-left: 130px;
+    margin-top: 10px;
+}
+#third{
+    padding-top: 10px;
+}
+.secondgrid{
+          display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    max-width: 79vw;
+    height: 330px;
+    margin: auto;
+    gap: 90px;
+    margin-top: 59px;
+}
+.thirdgrid{
+           display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    max-width: 79vw;
+    height: 122px;
+    margin: auto;
+    gap: 135px;
+    /* margin-top: 5px; */
+}
+.a p{
+        font-size: 15px;
+    line-height: 22px;
+    font-family: inherit;
+}
+.b p{
+        font-size: 15px;
+    line-height: 22px;
+    font-family: inherit;
+}
+.c p{
+        font-size: 15px;
+    line-height: 22px;
+    font-family: inherit;
+}
+/* main fouth part(blue) */
+.blue{
+    height: 626px;
+    width: 100%;
+    background-color: rgb(248, 248, 248);
+    background: rgb(30, 75, 130);
+    
+}
+.im img{
+    height: 420px;
+    width: 520px;
+    margin: 100px;
+}
+.txt h1{
+    color: white;
+    font-size: 48px;
+}
+.forthgrid{
+       display: grid;
+    grid-template-columns: 1fr 470px;
+    grid-template-rows: 1fr;
+    height: 100px;
+    width: 100px;
+    gap: 70px;
+}
+.txt{
+    margin-top: 78px;
+}
+.txt .yellowline{
+    height: 4px;
+    width: 130px;
+    background-color:rgb(255, 202, 32);
+    /* margin-left: 130px; */
+    margin-top: 10px;
+}
+.txt p{
+    color: white;
+    font-size: 32px;
+    margin-top: 40px;
+    line-height: 46px;
+    font-family: "Noto Sans", sans-serif;
+}
+.txt a button{
+        padding: 15px 27px;
+    font-size: 26px;
+    font-weight: bolder;
+    border: none;
+    border-radius: 37px;
+    background-color: rgb(255, 202, 33);
+    margin-top: 46px;
+    cursor: pointer;
+}
+/* main fivth part */
+.twophoto{
+           height: 497px;
+    width: 100%;
+    background-color: rgb(248, 248, 248);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.twophoto .yellowline{
+       height: 4px;
+    width: 130px;
+    background-color: rgb(255, 202, 32);
+    margin-top: 5px;
+    margin-right: 208px;
+}
+.twophoto h1{
+    font-size: 48px;
+    margin-top: 47px;
+}
+.fivegrid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    height: 242px;
+    width: 1197px;
+    margin-top: 76px;
+    gap: 100px;
+}
+.i img{
+        height: 195px;
+}
+.u img{
+   box-shadow: 0px 4px 5px rgb(178 178 178);
+    border-radius: 14px;
+}
+/* footer part */
+footer{
+    width: 100%;
+    height: 400px;
+    background-color: black;
+}
